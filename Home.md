@@ -5,4 +5,4 @@ This will be updated with more information soon but it will serve first to the f
 
 ## En vrac 
 
-* ordre du jour prochain rdv
+* [ordre du jour prochain rdv](https://github.com/DearSecrets/community/wiki/Ordre-du-jour-prochain-rendez-vous)
